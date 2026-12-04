@@ -391,6 +391,8 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 .c-globe { --c: #2f3dff; }
 .c-shield { --c: #2f3dff; }
 .c-sophos { --c: #005BC8; }
+.c-tailscale { --c: #242424; }
+.c-telegram { --c: #26A5E4; }
 .c-acronis { --c: #1E6FD9; }
 .c-activity { --c: #2f3dff; }
 .c-backup { --c: #2f3dff; }
@@ -437,3 +439,12 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
   .tile .icon { font-size: 24px; }
   .work-stats dt { font-size: 28px; }
 }
+
+/* Capturas reales del homelab */
+.work-desc { margin: 18px 0 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; max-width: 52ch; }
+.work-shots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; align-items: end; }
+.work-shots figure { margin: 0; }
+.work-shots img { display: block; width: 100%; height: auto; background: #1d2333; border-radius: 6px; }
+.work-shots figure:nth-child(-n+3) img { padding: 10px 12px; box-sizing: border-box; }
+.work-shots figcaption { margin-top: 8px; font-size: 12px; color: var(--ink-2); }
+@media (max-width: 700px) { .work-shots { grid-template-columns: minmax(0, 1fr); } }
