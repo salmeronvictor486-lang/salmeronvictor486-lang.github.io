@@ -101,7 +101,6 @@
     "sk.maintenance": "Maintenance",
     "sk3.title": "Networking & security",
     "sk.lan": "LAN networks",
-    "sk.monitoring": "Monitoring",
     "sk4.title": "Development",
     "sk.ai": "AI · Claude",
     "langs.title": "Languages",

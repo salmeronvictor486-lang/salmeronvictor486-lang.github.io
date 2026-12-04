@@ -390,6 +390,8 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 .c-network { --c: #2f3dff; }
 .c-globe { --c: #2f3dff; }
 .c-shield { --c: #2f3dff; }
+.c-sophos { --c: #005BC8; }
+.c-acronis { --c: #1E6FD9; }
 .c-activity { --c: #2f3dff; }
 .c-backup { --c: #2f3dff; }
 .c-cpu { --c: #2f3dff; }
