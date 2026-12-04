@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /v1/
+Disallow: /v2/
 
 Sitemap: https://victorsalmeron.dev/sitemap.xml

@@ -38,3 +38,6 @@ cv/fuente/          Plantillas HTML de los CV
 - **v1 · diseño editorial** (hasta el 28/10/2026): copia completa en `v1/`, visible en https://victorsalmeron.dev/v1/ (Google no la indexa).
   Para volver a ella: copiar `v1/index.html`, `v1/assets/` y `v1/cv/` a la raíz (y quitar la línea `<meta name="robots" content="noindex, nofollow">` del `index.html`).
   También está en el historial de git, en el commit `31c766b`.
+- **v2 · antes de hacerla más visual** (hasta el 04/12/2026): copia completa en `v2/`, visible en https://victorsalmeron.dev/v2/ (Google no la indexa).
+  Para volver a ella: copiar `v2/index.html`, `v2/assets/` y `v2/cv/` a la raíz, quitar la línea `<meta name="robots" content="noindex, nofollow">` y cambiar `../dragon-fall/` por `dragon-fall/` en el `index.html`.
+  La v2 también está en el historial de git, en el commit `eac9755`.
