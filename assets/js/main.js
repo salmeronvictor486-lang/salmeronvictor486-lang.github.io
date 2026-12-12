@@ -342,6 +342,44 @@
   try { saved = localStorage.getItem("lang"); } catch (e) { saved = null; }
   setLang(saved || ((navigator.language || "es").toLowerCase().indexOf("en") === 0 ? "en" : "es"));
 
+  // ---------- Barra de lectura: línea azul arriba que marca cuánto llevas de página ----------
+  var progressBar = document.querySelector(".read-progress");
+  if (progressBar) {
+    var progressTick = false;
+    var updateProgress = function () {
+      progressTick = false;
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ")";
+    };
+    window.addEventListener("scroll", function () { if (!progressTick) { progressTick = true; requestAnimationFrame(updateProgress); } }, { passive: true });
+    updateProgress();
+  }
+
+  // ---------- Capturas ampliables: al pulsar una captura del Homelab se ve en grande ----------
+  var shots = document.querySelectorAll(".work-shots img");
+  if (shots.length && typeof HTMLDialogElement === "function") {
+    var lb = document.createElement("dialog");
+    lb.className = "lightbox";
+    lb.innerHTML = '<button class="lightbox-close mono" type="button"></button><div class="lightbox-scroll"><img alt=""></div><p class="lightbox-cap mono"></p>';
+    document.body.appendChild(lb);
+    var lbImg = lb.querySelector("img"), lbCap = lb.querySelector(".lightbox-cap"), lbClose = lb.querySelector(".lightbox-close");
+    lb.addEventListener("click", function (ev) { if (ev.target !== lbImg && !ev.target.closest(".lightbox-scroll")) lb.close(); });
+    shots.forEach(function (img) {
+      img.setAttribute("tabindex", "0");
+      img.setAttribute("role", "button");
+      var open = function () {
+        lbImg.src = img.currentSrc || img.src;
+        lbImg.alt = img.alt;
+        var cap = img.closest("figure").querySelector("figcaption");
+        lbCap.textContent = cap ? cap.textContent : "";
+        lbClose.textContent = currentLang === "en" ? "Close ✕" : "Cerrar ✕";
+        lb.showModal();
+      };
+      img.addEventListener("click", open);
+      img.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); open(); } });
+    });
+  }
+
   // ---------- Sin animaciones: mostrarlo todo y salir ----------
   if (!motion) {
     html.classList.add("is-ready");
@@ -514,6 +552,25 @@
       v: target, duration: 1.6, ease: "power3.out",
       scrollTrigger: { trigger: el, start: "top 85%", once: true },
       onUpdate: function () { el.textContent = String(Math.round(obj.v)); }
+    });
+  });
+
+  // Números de los proyectos: suben al aparecer (59→72 sube de 59 a 72; 80.609 conserva el punto)
+  document.querySelectorAll(".work-stats dt").forEach(function (dt) {
+    var text = dt.textContent;
+    var m = text.match(/^(\d+)→(\d+)$/) || text.match(/^([\d.]+)(.*)$/);
+    if (!m) return;
+    var arrow = text.indexOf("→") > -1;
+    var from = arrow ? parseInt(m[1], 10) : 0;
+    var to = parseInt((arrow ? m[2] : m[1]).replace(/\./g, ""), 10);
+    var suffix = arrow ? "" : m[2];
+    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
+    var obj = { v: from };
+    dt.textContent = (arrow ? m[1] + "→" + fmt(from) : fmt(from) + suffix);
+    gsap.to(obj, {
+      v: to, duration: 1.6, ease: "power3.out",
+      scrollTrigger: { trigger: dt, start: "top 88%", once: true },
+      onUpdate: function () { var n = fmt(Math.round(obj.v)); dt.textContent = arrow ? m[1] + "→" + n : n + suffix; }
     });
   });
 
