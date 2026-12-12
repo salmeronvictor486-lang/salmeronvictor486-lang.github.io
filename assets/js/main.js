@@ -574,6 +574,45 @@
     });
   });
 
+  // Títulos grandes (efecto Verso): cada frase sube desde detrás de una máscara, con una ligera inclinación
+  gsap.utils.toArray(".verso").forEach(function (title) {
+    gsap.from(title.querySelectorAll(".vs > *"), {
+      yPercent: 115, rotate: 5, duration: 1.3, ease: "expo.out", stagger: 0.14,
+      scrollTrigger: { trigger: title, start: "top 85%", once: true }
+    });
+  });
+
+  // Enlaces que ruedan (efecto Weekender): al pasar el ratón, el texto sube y lo sustituye una copia
+  document.querySelectorAll(".roll").forEach(function (link) {
+    var clip = document.createElement("span"), inner = document.createElement("span");
+    clip.className = "roll-clip";
+    inner.className = "roll-in";
+    while (link.firstChild) inner.appendChild(link.firstChild);
+    clip.appendChild(inner);
+    link.appendChild(clip);
+  });
+
+  // «¿Hablamos?» (efecto Echo): cada letra rueda empezando por el centro
+  var echo = document.querySelector(".contact-title .line-inner");
+  if (echo && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    var splitEcho = function () {
+      if (echo.querySelector(".ch")) return;
+      var chars = Array.from(echo.textContent);
+      var mid = (chars.length - 1) / 2;
+      echo.textContent = "";
+      chars.forEach(function (c, i) {
+        var s = document.createElement("span");
+        s.className = "ch";
+        s.textContent = c;
+        s.style.transitionDelay = (Math.abs(i - mid) * 0.035).toFixed(3) + "s";
+        echo.appendChild(s);
+      });
+    };
+    var title = echo.closest(".contact-title");
+    title.addEventListener("mouseenter", function () { splitEcho(); requestAnimationFrame(function () { title.classList.add("is-echo"); }); });
+    title.addEventListener("mouseleave", function () { title.classList.remove("is-echo"); });
+  }
+
   // Título grande del contacto
   gsap.from(".contact-title .line-inner", {
     yPercent: 105, duration: 1.4, ease: "expo.out",
