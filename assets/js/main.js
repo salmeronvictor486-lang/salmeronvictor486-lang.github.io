@@ -128,6 +128,7 @@
     "contact.email": "Send me an email",
     "contact.copy": "Copy email",
     "contact.copied": "Email copied ✓",
+    "logo.home": ", home",
     "footer.privacy": "No cookies · Anonymous visit counts",
     "footer.top": "Back to top ↑"
   };
@@ -180,7 +181,7 @@
     var desc = document.querySelector('meta[name="description"]');
     if (desc) desc.setAttribute("content", META[currentLang].description);
     if (langButton) {
-      langButton.setAttribute("aria-label", en ? "Cambiar a castellano" : "Switch to English");
+      langButton.setAttribute("aria-label", en ? "ES / EN: Cambiar a castellano" : "ES / EN: Switch to English");
       langButton.querySelectorAll("[data-lang-opt]").forEach(function (opt) {
         opt.classList.toggle("is-active", opt.getAttribute("data-lang-opt") === currentLang);
       });
@@ -573,6 +574,24 @@
       onUpdate: function () { var n = fmt(Math.round(obj.v)); dt.textContent = arrow ? m[1] + "→" + n : n + suffix; }
     });
   });
+
+  // Habilidades (efecto Chapter): las tarjetas entran desde la derecha, una detrás de otra, y se quedan escalonadas
+  var chapter = document.querySelector(".chapter");
+  if (chapter) {
+    var cards = chapter.querySelectorAll(".skill-col");
+    if (window.matchMedia("(min-width: 1081px)").matches) {
+      gsap.from(cards, {
+        x: function (i) { return window.innerWidth * (0.32 + i * 0.12); }, rotate: 2, autoAlpha: 0,
+        ease: "power3.out", stagger: 0.12,
+        scrollTrigger: { trigger: chapter, start: "top 92%", end: "top 40%", scrub: 0.8 }
+      });
+    } else {
+      gsap.from(cards, {
+        x: 80, autoAlpha: 0, duration: 0.9, ease: "power3.out", stagger: 0.12,
+        scrollTrigger: { trigger: chapter, start: "top 85%", once: true }
+      });
+    }
+  }
 
   // Títulos grandes (efecto Verso): cada frase sube desde detrás de una máscara, con una ligera inclinación
   gsap.utils.toArray(".verso").forEach(function (title) {

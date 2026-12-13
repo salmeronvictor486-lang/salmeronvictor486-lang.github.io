@@ -42,12 +42,12 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261212c">
-  <script src="assets/js/boot.js?v=20261212c"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261213a">
+  <script src="assets/js/boot.js?v=20261213a"></script>
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
   <script src="assets/vendor/lenis.min.js" defer></script>
-  <script src="assets/js/main.js?v=20261212c" defer></script>
+  <script src="assets/js/main.js?v=20261213a" defer></script>
   <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
   <script data-goatcounter="https://victorsalmeron.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -93,7 +93,7 @@
 
   <div class="read-progress" aria-hidden="true"></div>
   <header class="topbar" id="top">
-    <a class="logo" href="#top" aria-label="Víctor Salmerón, inicio">Víctor Salmerón<sup>©26</sup></a>
+    <a class="logo" href="#top">Víctor Salmerón<sup>©26</sup><span class="sr" data-i18n="logo.home">, inicio</span></a>
     <p class="clock mono" aria-hidden="true">Barcelona — <time class="clock-time">--:--</time></p>
     <nav class="topnav" aria-label="Principal">
       <ul class="topnav-list" id="nav-menu">
@@ -103,7 +103,7 @@
         <li><a href="#contacto" class="roll"><span data-i18n="nav.contact">Contacto</span></a></li>
         <li><a href="cv/cv-victor-salmeron-helpdesk.pdf" download data-href-en="cv/cv-victor-salmeron-helpdesk-en.pdf" data-goatcounter-click="descarga-cv-menu" data-goatcounter-title="Descarga del CV (menú)" class="roll"><span data-i18n="nav.cv">CV ↓</span></a></li>
       </ul>
-      <button class="lang-toggle mono" type="button" aria-label="Switch to English">
+      <button class="lang-toggle mono" type="button" aria-label="ES / EN: Switch to English">
         <span class="lang-opt" data-lang-opt="es">ES</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-opt" data-lang-opt="en">EN</span>
       </button>
       <button class="menu-toggle mono" type="button" aria-expanded="false" aria-controls="nav-menu">
@@ -128,7 +128,7 @@
 
         <figure class="hero-fig">
           <div class="hero-img">
-            <img src="assets/img/victor-2026.webp" width="1254" height="1254" alt="Retrato de Víctor Salmerón Gavilán con camiseta negra" data-i18n-alt="photo.alt">
+            <img src="assets/img/victor-2026.webp" srcset="assets/img/victor-2026-640.webp 640w, assets/img/victor-2026.webp 1254w" sizes="(max-width: 760px) 320px, 26vw" fetchpriority="high" width="1254" height="1254" alt="Retrato de Víctor Salmerón Gavilán con camiseta negra" data-i18n-alt="photo.alt">
           </div>
           <figcaption class="mono" data-i18n="photo.caption">Fig. 01 — Barcelona, 2026</figcaption>
         </figure>
@@ -239,16 +239,16 @@
         <div class="folio-sticky">
           <div class="folio-world">
             <a class="folio-card" href="#p-homelab" data-num="P—01" data-name="Homelab · ciberseguridad" data-cat="Raspberry Pi 5 · terminado" data-cat-en="Raspberry Pi 5 · completed">
-              <img src="assets/img/homelab-card.webp" width="1200" height="675" alt="Homelab con Raspberry Pi 5" loading="lazy">
+              <img src="assets/img/homelab-card.webp" srcset="assets/img/homelab-card-640.webp 640w, assets/img/homelab-card.webp 1200w" sizes="(max-width: 760px) 86vw, 46vw" width="1200" height="675" alt="Homelab con Raspberry Pi 5" loading="lazy">
             </a>
             <a class="folio-card" href="#p-tico" data-num="P—02" data-name="TICO AI Assistant" data-cat="App de escritorio" data-cat-en="Desktop app">
-              <img src="assets/img/tico-2026.jpg" width="1200" height="675" alt="TICO AI Assistant" loading="lazy">
+              <img src="assets/img/tico-2026.webp" srcset="assets/img/tico-2026-640.webp 640w, assets/img/tico-2026.webp 1200w" sizes="(max-width: 760px) 86vw, 46vw" width="1200" height="675" alt="TICO AI Assistant" loading="lazy">
             </a>
             <a class="folio-card" href="#p-dragon" data-num="P—03" data-name="Dragon Fall" data-cat="Videojuego web" data-cat-en="Web game">
-              <img src="assets/img/dragon-fall.webp" width="1200" height="675" alt="Dragon Fall" loading="lazy">
+              <img src="assets/img/dragon-fall.webp" srcset="assets/img/dragon-fall-640.webp 640w, assets/img/dragon-fall.webp 1200w" sizes="(max-width: 760px) 86vw, 46vw" width="1200" height="675" alt="Dragon Fall" loading="lazy">
             </a>
             <a class="folio-card" href="https://github.com/salmeronvictor486-lang/salmeronvictor486-lang.github.io" target="_blank" rel="noopener noreferrer" data-num="P—04" data-name="victorsalmeron.dev" data-cat="Esta web · código" data-cat-en="This website · code">
-              <img src="assets/img/web-card.webp" width="1200" height="675" alt="victorsalmeron.dev" loading="lazy">
+              <img src="assets/img/web-card.webp" srcset="assets/img/web-card-640.webp 640w, assets/img/web-card.webp 1200w" sizes="(max-width: 760px) 86vw, 46vw" width="1200" height="675" alt="victorsalmeron.dev" loading="lazy">
             </a>
           </div>
           <div class="folio-info" aria-hidden="true">
@@ -263,7 +263,7 @@
 
       <article class="work" id="p-homelab">
         <div class="work-media">
-          <img class="parallax" src="assets/img/homelab.webp" width="1200" height="840" alt="Raspberry Pi 5 con ventilador activo y su caja oficial, junto a la salida del comando pihole status" data-i18n-alt="hl.alt" loading="lazy">
+          <img class="parallax" src="assets/img/homelab.webp" srcset="assets/img/homelab-640.webp 640w, assets/img/homelab.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="840" alt="Raspberry Pi 5 con ventilador activo y su caja oficial, junto a la salida del comando pihole status" data-i18n-alt="hl.alt" loading="lazy">
         </div>
         <div class="work-info">
           <p class="mono work-meta"><span>P—01</span><span data-i18n="hl.cat">Homelab de ciberseguridad · Raspberry Pi 5</span></p>
@@ -290,7 +290,7 @@
 
       <article class="work work-flip" id="p-tico">
         <a class="work-media" href="https://victorsalmeron.dev/TICO-AI-ASSITANT/" target="_blank" rel="noopener noreferrer" aria-label="TICO AI Assistant — web">
-          <img class="parallax" src="assets/img/tico-2026.jpg" width="1200" height="675" alt="Pantalla de presentación de TICO: un pequeño robot blanco con ojos turquesa" data-i18n-alt="tico.alt" loading="lazy">
+          <img class="parallax" src="assets/img/tico-2026.webp" srcset="assets/img/tico-2026-640.webp 640w, assets/img/tico-2026.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="675" alt="Pantalla de presentación de TICO: un pequeño robot blanco con ojos turquesa" data-i18n-alt="tico.alt" loading="lazy">
         </a>
         <div class="work-info">
           <p class="mono work-meta"><span>P—02</span><span data-i18n="tico.cat">App de escritorio · Windows / macOS / Linux</span></p>
@@ -311,7 +311,7 @@
 
       <article class="work" id="p-dragon">
         <a class="work-media" href="dragon-fall/" target="_blank" rel="noopener" aria-label="Dragon Fall — jugar" data-goatcounter-click="jugar-dragon-fall-imagen" data-goatcounter-title="Jugar a Dragon Fall (imagen)">
-          <img class="parallax" src="assets/img/dragon-fall.webp" width="1200" height="675" alt="Pantalla de título de Dragon Fall: logo pixel art sobre un atardecer, Goku en la nube Kinton y Goku y Vegeta Super Saiyan a los lados del menú" data-i18n-alt="df.alt" loading="lazy">
+          <img class="parallax" src="assets/img/dragon-fall.webp" srcset="assets/img/dragon-fall-640.webp 640w, assets/img/dragon-fall.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="675" alt="Pantalla de título de Dragon Fall: logo pixel art sobre un atardecer, Goku en la nube Kinton y Goku y Vegeta Super Saiyan a los lados del menú" data-i18n-alt="df.alt" loading="lazy">
         </a>
         <div class="work-info">
           <p class="mono work-meta"><span>P—03</span><span data-i18n="df.cat">Videojuego web · navegador y móvil</span></p>
@@ -372,8 +372,8 @@
         <span class="mono sec-num">05</span>
         <span class="mono sec-label" data-i18n="skills.kicker">Habilidades</span>
       </header>
-      <div class="skills">
-        <div class="skill-col reveal">
+      <div class="skills chapter">
+        <div class="skill-col">
           <h3 class="mono" data-i18n="sk1.title">Soporte y sistemas</h3>
           <ul class="skill-icons">
             <li><svg class="icon icon-line c-headset" aria-hidden="true" focusable="false"><use href="#i-headset"/></svg><span>Help Desk</span></li>
@@ -384,7 +384,7 @@
             <li><svg class="icon icon-line c-document" aria-hidden="true" focusable="false"><use href="#i-document"/></svg><span>Office</span></li>
           </ul>
         </div>
-        <div class="skill-col reveal">
+        <div class="skill-col">
           <h3 class="mono" data-i18n="sk2.title">Hardware y servidores</h3>
           <ul class="skill-icons">
             <li><svg class="icon icon-line c-wrench" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg><span data-i18n="sk.assembly">Montaje</span></li>
@@ -395,7 +395,7 @@
             <li><svg class="icon icon-line c-activity" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg><span data-i18n="sk.maintenance">Mantenimiento</span></li>
           </ul>
         </div>
-        <div class="skill-col reveal">
+        <div class="skill-col">
           <h3 class="mono" data-i18n="sk3.title">Redes y ciberseguridad</h3>
           <ul class="skill-icons">
             <li><svg class="icon icon-line c-network" aria-hidden="true" focusable="false"><use href="#i-network"/></svg><span data-i18n="sk.lan">Redes LAN</span></li>
@@ -404,12 +404,12 @@
             <li><svg class="icon icon-line c-sophos" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span>Sophos</span></li>
             <li><svg class="icon icon-line c-acronis" aria-hidden="true" focusable="false"><use href="#i-cloudprotect"/></svg><span>Acronis Cyber Protect Cloud</span></li>
             <li><svg class="icon c-cloudflare" aria-hidden="true" focusable="false"><use href="#i-cloudflare"/></svg><span>Cloudflare</span></li>
-            <li><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="sk.hardening">Bastionado · UFW · Lynis</span></li>
+            <li><svg class="icon icon-line c-search" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><span data-i18n="sk.hardening">Bastionado · UFW · Lynis</span></li>
             <li><svg class="icon icon-line c-activity" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg><span>CrowdSec · Nmap</span></li>
             <li><svg class="icon c-tailscale" aria-hidden="true" focusable="false"><use href="#i-tailscale"/></svg><span>Tailscale (VPN)</span></li>
           </ul>
         </div>
-        <div class="skill-col reveal">
+        <div class="skill-col">
           <h3 class="mono" data-i18n="sk4.title">Desarrollo</h3>
           <ul class="skill-icons">
             <li><svg class="icon c-cplusplus" aria-hidden="true" focusable="false"><use href="#i-cplusplus"/></svg><span>C++</span></li>

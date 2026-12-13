@@ -41,7 +41,7 @@
   --paper-2: #e6e2d9;
   --ink: #121211;
   --ink-2: #3d3c38;
-  --muted: #7b7972;
+  --muted: #64625c;
   --line: rgb(18 18 17 / 14%);
   --accent: #2f3dff;
   --sans: "Inter Tight", "Segoe UI", system-ui, sans-serif;
@@ -72,7 +72,7 @@ body {
 /* Grano de papel muy sutil */
 body::after {
   content: ""; position: fixed; inset: 0; z-index: 90; pointer-events: none;
-  background: url("../img/grain.png") repeat; opacity: .07; mix-blend-mode: multiply;
+  background: url("../img/grain.webp") repeat; opacity: .07; mix-blend-mode: multiply;
 }
 
 ::selection { background: var(--accent); color: var(--paper); }
@@ -498,3 +498,15 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 .contact-title .ch { display: inline-block; text-shadow: 0 1.06em currentColor; transition: transform .6s cubic-bezier(.65, 0, .25, 1); }
 .contact-title.is-echo .ch { transform: translateY(-1.06em); }
 @media (prefers-reduced-motion: reduce) { .roll:hover .roll-in, .contact-title.is-echo .ch { transform: none; } }
+
+/* Habilidades como tarjetas escalonadas (Chapter) */
+.chapter .skill-col { background: var(--paper-2); border-radius: 16px; padding: 22px 20px 26px; }
+.chapter .skill-col:nth-child(2) { background: #e2ded4; }
+.chapter .skill-col:nth-child(3) { background: #dcd8cd; }
+.chapter .skill-col:nth-child(4) { background: #d6d2c6; }
+@media (min-width: 1081px) {
+  .chapter { align-items: start; padding-bottom: 96px; }
+  .chapter .skill-col:nth-child(2) { margin-top: 32px; }
+  .chapter .skill-col:nth-child(3) { margin-top: 64px; }
+  .chapter .skill-col:nth-child(4) { margin-top: 96px; }
+}
