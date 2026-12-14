@@ -499,14 +499,14 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 .contact-title.is-echo .ch { transform: translateY(-1.06em); }
 @media (prefers-reduced-motion: reduce) { .roll:hover .roll-in, .contact-title.is-echo .ch { transform: none; } }
 
-/* Habilidades como tarjetas escalonadas (Chapter) */
+/* Habilidades como tarjetas (Chapter), compactas */
 .chapter .skill-col { background: var(--paper-2); border-radius: 16px; padding: 22px 20px 26px; }
 .chapter .skill-col:nth-child(2) { background: #e2ded4; }
 .chapter .skill-col:nth-child(3) { background: #dcd8cd; }
 .chapter .skill-col:nth-child(4) { background: #d6d2c6; }
-@media (min-width: 1081px) {
-  .chapter { align-items: start; padding-bottom: 96px; }
-  .chapter .skill-col:nth-child(2) { margin-top: 32px; }
-  .chapter .skill-col:nth-child(3) { margin-top: 64px; }
-  .chapter .skill-col:nth-child(4) { margin-top: 96px; }
-}
+#habilidades { padding-block: clamp(56px, 7vw, 96px); overflow-x: clip; }
+#habilidades .sec-head { margin-bottom: clamp(24px, 3vw, 36px); }
+#habilidades .langs { margin-top: 32px; }
+
+/* Nunca dejar mover la página hacia los lados */
+html, body { overflow-x: clip; }

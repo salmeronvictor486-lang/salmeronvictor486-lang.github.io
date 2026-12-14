@@ -575,13 +575,13 @@
     });
   });
 
-  // Habilidades (efecto Chapter): las tarjetas entran desde la derecha, una detrás de otra, y se quedan escalonadas
+  // Habilidades (efecto Chapter): las tarjetas entran desde la derecha, una detrás de otra
   var chapter = document.querySelector(".chapter");
   if (chapter) {
     var cards = chapter.querySelectorAll(".skill-col");
     if (window.matchMedia("(min-width: 1081px)").matches) {
       gsap.from(cards, {
-        x: function (i) { return window.innerWidth * (0.32 + i * 0.12); }, rotate: 2, autoAlpha: 0,
+        x: function (i) { return 160 + i * 90; }, rotate: 2, autoAlpha: 0,
         ease: "power3.out", stagger: 0.12,
         scrollTrigger: { trigger: chapter, start: "top 92%", end: "top 40%", scrub: 0.8 }
       });
