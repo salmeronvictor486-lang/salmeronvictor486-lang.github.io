@@ -136,23 +136,11 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 
 .hero-grid {
   margin-top: auto; padding-top: clamp(28px, 5vh, 56px);
-  display: grid; grid-template-columns: 1.3fr .7fr 1fr; gap: clamp(20px, 3vw, 48px); align-items: end;
+  display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(32px, 6vw, 120px); align-items: end;
 }
 .hero-lede { font-size: clamp(22px, 2.1vw, 34px); line-height: 1.12; letter-spacing: -.02em; max-width: 17em; }
 .hero-lede em { font-size: 1.08em; }
 .hero-cta { margin-top: 22px; }
-.hero-fig figcaption { margin-top: 10px; color: var(--muted); }
-.hero-img { overflow: hidden; aspect-ratio: 1 / 1; background: var(--paper-2); }
-/* Monograma en lugar de foto */
-.hero-mark { position: relative; display: grid; place-items: center; border-radius: 4px; }
-.hero-ring { position: absolute; inset: 6%; width: 88%; height: 88%; animation: ring-spin 28s linear infinite; }
-.hero-ring text { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; fill: var(--ink-2, #3a3935); }
-.hero-mark-letters { font-family: var(--serif); font-style: italic; font-size: clamp(64px, 7vw, 120px); line-height: 1; letter-spacing: -.03em; color: var(--ink); transition: transform 1.2s var(--ease), color .6s var(--ease); }
-.hero-mark-letters .dot { color: var(--accent); margin: 0 .05em 0 .02em; }
-.hero-fig:hover .hero-mark-letters { transform: scale(1.06); }
-.hero-fig:hover .hero-ring { animation-duration: 9s; }
-@keyframes ring-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .hero-ring { animation: none; } }
 .hero-facts { display: grid; gap: 0; border-top: 1px solid var(--ink); }
 .fact { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .fact dt { color: var(--muted); padding-top: 2px; }
@@ -284,8 +272,6 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 }
 
 @media (max-width: 1080px) {
-  .hero-grid { grid-template-columns: 1fr 1fr; }
-  .hero-lede { grid-column: 1 / -1; }
   .skills { grid-template-columns: repeat(2, 1fr); }
   .row { grid-template-columns: 120px 1fr; }
   .row-place { grid-column: 2; justify-self: start; font-size: 20px; }
@@ -307,7 +293,6 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
   .hero { padding-top: 88px; min-height: auto; }
   .hero-title { font-size: 22vw; }
   .hero-grid { grid-template-columns: 1fr; margin-top: 32px; }
-  .hero-fig { max-width: 320px; }
   .fact { grid-template-columns: 96px 1fr; }
 
   .about-grid, .xp, .work, .skills { grid-template-columns: 1fr; }

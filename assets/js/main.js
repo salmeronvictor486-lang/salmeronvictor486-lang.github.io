@@ -47,8 +47,6 @@
     "hero.l2": "IT support and systems",
     "hero.l3": ". Real experience with clients and my own server, built and secured at home.",
     "hero.cv": "Download CV (PDF)",
-    "mark.ring": "IT SUPPORT · SYSTEMS · NETWORKS · CYBERSECURITY · BARCELONA · ",
-    "photo.caption": "Fig. 01 — Barcelona, 2026",
     "fact1.k": "(01) Now",
     "fact1.v": "Studying DAM and ASIR at the same time, Colegio Vedruna Vall",
     "fact2.k": "(02) Before",
@@ -475,9 +473,7 @@
   html.classList.add("is-ready");
   gsap.timeline({ defaults: { ease: "expo.out" } })
     .to(heroLines, { yPercent: 0, duration: 1.5, stagger: 0.1 }, 0.15)
-    .to(heroFades, { autoAlpha: 1, y: 0, duration: 1.2, stagger: 0.1 }, 0.7)
-    .from(".hero-mark-letters", { scale: 1.3, duration: 2 }, 0.7)
-    .from(".hero-ring", { rotate: -120, scale: 0.85, duration: 2.2 }, 0.7);
+    .to(heroFades, { autoAlpha: 1, y: 0, duration: 1.2, stagger: 0.1 }, 0.7);
 
   // El título del hero se desplaza un poco más lento que la página
   gsap.to(".hero-title", {
