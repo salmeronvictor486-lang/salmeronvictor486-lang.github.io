@@ -270,7 +270,8 @@
   // de texto y <span>, nunca con innerHTML. El texto final se pide al terminar (finalText), así
   // un cambio de idioma a mitad de animación acaba siempre en el idioma correcto.
   var GLYPHS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=/<>";
-  function scramble(el, finalText, duration) {
+  function scramble(el, finalText, duration, glyphs) {
+    glyphs = glyphs || GLYPHS;
     var id = (el.__scr || 0) + 1;
     el.__scr = id;
     if (reduceMotion) { el.textContent = finalText(); return; }
@@ -285,7 +286,7 @@
       if (k < 1) {
         var noise = document.createElement("span");
         noise.className = "scr";
-        noise.textContent = target.slice(fixed).replace(/\S/g, function () { return GLYPHS[Math.floor(Math.random() * GLYPHS.length)]; });
+        noise.textContent = target.slice(fixed).replace(/\S/g, function () { return glyphs[Math.floor(Math.random() * glyphs.length)]; });
         el.appendChild(noise);
         requestAnimationFrame(frame);
       }
@@ -464,7 +465,17 @@
   html.classList.add("is-ready");
   gsap.timeline({ defaults: { ease: "expo.out" } })
     .to(heroLines, { yPercent: 0, duration: 1.5, stagger: 0.1 }, 0.15)
-    .to(heroFades, { autoAlpha: 1, y: 0, duration: 1.2, stagger: 0.1 }, 0.7);
+    .to(heroFades, { autoAlpha: 1, y: 0, duration: 1.2, stagger: 0.1 }, 0.7)
+    .add(decodeHero, 0.7);
+
+  // La frase del inicio se «descifra» una sola vez, como en una terminal
+  function decodeHero() {
+    var lower = "abcdefghijklmnopqrstuvwxyz0123456789";
+    var a = document.querySelector('.hero-lede [data-i18n="hero.l1"]');
+    var b = document.querySelector('.hero-lede [data-i18n="hero.l2"]');
+    if (a) scramble(a, i18nText(a), 450, lower);
+    if (b) scramble(b, i18nText(b), 1200, lower);
+  }
 
   // El título del hero se desplaza un poco más lento que la página
   gsap.to(".hero-title", {
