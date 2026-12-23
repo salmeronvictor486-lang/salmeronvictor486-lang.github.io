@@ -11,12 +11,11 @@
 
   // ---------- Traducciones (el castellano está en el HTML) ----------
   var EN = {
-    "job.t1": "Help Desk",
-    "job.t2": "Backups",
-    "job.t3": "Servers",
-    "job.t4": "Building & repair",
-    "job.t5": "Cybersecurity",
-    "job.t6": "Customer service",
+    "job.t1": "Help desk for clients: diagnosing and solving incidents, installing Office and removing unwanted software.",
+    "job.t2": "Backups of client servers: running and maintaining them.",
+    "job.t3": "Building, configuring and repairing servers and computers.",
+    "job.t4": "Client cybersecurity from a central console: antivirus and updates.",
+    "job.t5": "Customer service in the shop.",
     "hl.s1": "security score in Lynis",
     "hl.s2": "ad and tracking domains blocked",
     "hl.s3": "ports open on the router",
@@ -44,9 +43,10 @@
     "nav.education": "Education",
     "nav.contact": "Contact",
     "nav.cv": "CV ↓",
-    "hero.l1": "IT technician who",
-    "hero.l2": "learns by doing",
-    "hero.l3": ". IT support, systems and, a little more every day, development.",
+    "hero.l1": "Technician in",
+    "hero.l2": "IT support and systems",
+    "hero.l3": ". Real experience with clients and my own server, built and secured at home.",
+    "hero.cv": "Download CV (PDF)",
     "mark.ring": "IT SUPPORT · SYSTEMS · NETWORKS · CYBERSECURITY · BARCELONA · ",
     "photo.caption": "Fig. 01 — Barcelona, 2026",
     "fact1.k": "(01) Now",
@@ -61,15 +61,15 @@
     "mq.security": "Cybersecurity",
     "mq.backups": "backups",
     "about.kicker": "About",
-    "st.a": "I'm a systems and networks technician studying",
+    "st.a": "I'm a systems and networks technician. I spent 9 months solving client incidents and I'm now studying",
     "st.b": "two higher degrees at once",
-    "st.c": "and I've spent 9 months solving real problems for real clients. I learn from every mistake until I understand its cause.",
-    "value1.title": "Active learning",
-    "value1.text": "I learn by building real projects.",
-    "value2.title": "I learn from my mistakes",
-    "value2.text": "I find the root cause and document it.",
-    "value3.title": "Perseverance",
-    "value3.text": "Two higher degrees at the same time.",
+    "st.c": ": ASIR and DAM.",
+    "value1.title": "Solving incidents",
+    "value1.text": "Diagnosing and fixing hardware and software faults.",
+    "value2.title": "Securing systems",
+    "value2.text": "My server: Lynis from 59 to 72 and 0 open ports.",
+    "value3.title": "Backups that work",
+    "value3.text": "Client backups and, at home, encrypted backups with tested restores.",
     "exp.kicker": "Experience",
     "job.months": "hours of real IT support · 9 months",
     "job.dates": "10.2025 — 06.2026 · Barcelona · On-site",
@@ -84,6 +84,7 @@
     "tico.tagline": "A small robot that lives at the top of your screen, chats with you and, only when you ask, looks at your screen to help.",
     "link.web": "Visit website",
     "link.code": "Code",
+    "link.docs": "View documentation",
     "hl.alt": "Raspberry Pi 5 with active cooler and its official case, next to the output of the pihole status command",
     "hl.cat": "Cybersecurity homelab · Raspberry Pi 5",
     "hl.tagline": "My own home server, built and secured by me: a Raspberry Pi 5 that blocks ads across the whole network, stores files, stops attacks and alerts my phone when an unknown device connects.",
@@ -94,8 +95,8 @@
     "folio.label": "Project index",
     "folio.hint": "Scroll or drag to explore",
     "edu.kicker": "Education",
-    "edu.t1": "Study, practice, repeat.",
-    "edu.t2": "A little more every day.",
+    "edu.t1": "SMR completed,",
+    "edu.t2": "ASIR and DAM in progress.",
     "edu1.date": "2026 — now",
     "edu1.title": "Higher Vocational Degree in Multiplatform Application Development (DAM)",
     "edu1.text": "C++ · SQL · Git · ends 2028",
@@ -273,26 +274,6 @@
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(address).then(done, function () { /* se queda visible debajo para copiarla a mano */ });
       } catch (e) { /* se queda visible debajo para copiarla a mano */ }
     });
-  }
-
-  // ---------- Frase de "Sobre mí" partida en palabras ----------
-  var statement = document.querySelector("[data-split]");
-  function splitStatement() {
-    if (!statement) return [];
-    var words = [];
-    statement.querySelectorAll("[data-i18n]").forEach(function (part) {
-      var text = part.textContent.trim();
-      part.textContent = "";
-      text.split(/\s+/).forEach(function (w, i, arr) {
-        var span = document.createElement("span");
-        span.className = "word";
-        span.textContent = w;
-        part.appendChild(span);
-        words.push(span);
-        if (i < arr.length - 1) part.appendChild(document.createTextNode(" "));
-      });
-    });
-    return words;
   }
 
   // ---------- Texto que se «descifra» (inspirado en «CIPHER — Signal scramble») ----------
@@ -523,20 +504,6 @@
       }
     });
   }, 2500);
-
-  // Frase que se "enciende" palabra a palabra al hacer scroll
-  var statementTween = null;
-  function buildStatement() {
-    if (statementTween) { statementTween.scrollTrigger && statementTween.scrollTrigger.kill(); statementTween.kill(); }
-    var words = splitStatement();
-    if (!words.length) return;
-    statementTween = gsap.fromTo(words, { opacity: 0.14 }, {
-      opacity: 1, ease: "none", stagger: 0.1,
-      scrollTrigger: { trigger: statement, start: "top 82%", end: "bottom 45%", scrub: true }
-    });
-  }
-  buildStatement();
-  onLangChange.push(function () { buildStatement(); ScrollTrigger.refresh(); });
 
   // Imágenes de proyectos con parallax dentro de su marco
   gsap.utils.toArray(".parallax").forEach(function (el) {

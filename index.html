@@ -41,12 +41,12 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261223a">
-  <script src="assets/js/boot.js?v=20261223a"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261223b">
+  <script src="assets/js/boot.js?v=20261223b"></script>
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
   <script src="assets/vendor/lenis.min.js" defer></script>
-  <script src="assets/js/main.js?v=20261223a" defer></script>
+  <script src="assets/js/main.js?v=20261223b" defer></script>
   <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
   <script data-goatcounter="https://victorsalmeron.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -120,10 +120,13 @@
       </h1>
 
       <div class="hero-grid">
-        <p class="hero-lede">
-          <span data-i18n="hero.l1">Técnico informático que</span>
-          <em data-i18n="hero.l2">aprende haciendo</em><span data-i18n="hero.l3">. Soporte IT, sistemas y, cada día un poco más, desarrollo.</span>
-        </p>
+        <div class="hero-intro">
+          <p class="hero-lede">
+            <span data-i18n="hero.l1">Técnico de</span>
+            <em data-i18n="hero.l2">soporte IT y sistemas</em><span data-i18n="hero.l3">. Experiencia real con clientes y un servidor propio montado y asegurado en casa.</span>
+          </p>
+          <p class="hero-cta"><a class="arrow-link roll" href="cv/cv-victor-salmeron-helpdesk.pdf" download data-href-en="cv/cv-victor-salmeron-helpdesk-en.pdf" data-goatcounter-click="descarga-cv-inicio" data-goatcounter-title="Descarga del CV (inicio)"><span data-i18n="hero.cv">Descargar CV (PDF)</span> ↓</a></p>
+        </div>
 
         <figure class="hero-fig">
           <div class="hero-img hero-mark" aria-hidden="true">
@@ -155,18 +158,6 @@
       <a class="scroll-cue mono" href="#sobre-mi" data-i18n="hero.scroll">↓ Desliza</a>
     </section>
 
-    <!-- CINTA -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span>Help Desk</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.servers">servidores</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>Windows · Linux</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.networks">redes</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span data-i18n="mq.security">Ciberseguridad</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.backups">copias de seguridad</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>Raspberry Pi</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em>Pi-hole</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>C++</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i>
-        </div>
-        <div class="marquee-group">
-          <span>Help Desk</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.servers">servidores</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>Windows · Linux</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.networks">redes</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span data-i18n="mq.security">Ciberseguridad</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em data-i18n="mq.backups">copias de seguridad</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>Raspberry Pi</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><em>Pi-hole</em><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i><span>C++</span><i><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg></i>
-        </div>
-      </div>
-    </div>
-
     <!-- 01 SOBRE MÍ -->
     <section class="section" id="sobre-mi">
       <header class="sec-head reveal">
@@ -174,28 +165,27 @@
         <span class="mono sec-label" data-i18n="about.kicker">Sobre mí</span>
       </header>
 
-      <p class="statement" data-split>
-        <span data-i18n="st.a">Soy técnico en sistemas y redes, estudio</span>
-        <em data-i18n="st.b">dos ciclos superiores a la vez</em>
-        <span data-i18n="st.c">y he pasado 9 meses resolviendo problemas reales de clientes. Aprendo de cada error hasta entender su causa.</span>
+      <p class="statement reveal">
+        <span data-i18n="st.a">Soy técnico en sistemas y redes. He pasado 9 meses resolviendo incidencias de clientes y ahora estudio</span>
+        <em data-i18n="st.b">dos ciclos superiores a la vez</em><span data-i18n="st.c">: ASIR y DAM.</span>
       </p>
 
       <div class="about-grid">
         <ol class="principles">
           <li class="reveal">
-            <span class="principle-icon"><svg class="icon icon-line c-bulb" aria-hidden="true" focusable="false"><use href="#i-bulb"/></svg></span>
-            <h3 data-i18n="value1.title">Aprendizaje activo</h3>
-            <p data-i18n="value1.text">Aprendo construyendo proyectos reales.</p>
+            <span class="principle-icon"><svg class="icon icon-line c-headset" aria-hidden="true" focusable="false"><use href="#i-headset"/></svg></span>
+            <h3 data-i18n="value1.title">Resolver incidencias</h3>
+            <p data-i18n="value1.text">Diagnóstico y solución de fallos de hardware y software.</p>
           </li>
           <li class="reveal">
-            <span class="principle-icon"><svg class="icon icon-line c-search" aria-hidden="true" focusable="false"><use href="#i-search"/></svg></span>
-            <h3 data-i18n="value2.title">Aprendo de mis errores</h3>
-            <p data-i18n="value2.text">Busco la causa raíz y la documento.</p>
+            <span class="principle-icon"><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>
+            <h3 data-i18n="value2.title">Asegurar sistemas</h3>
+            <p data-i18n="value2.text">Mi servidor: de 59 a 72 en Lynis y 0 puertos abiertos.</p>
           </li>
           <li class="reveal">
-            <span class="principle-icon"><svg class="icon icon-line c-target" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></span>
-            <h3 data-i18n="value3.title">Constancia</h3>
-            <p data-i18n="value3.text">Dos ciclos superiores a la vez.</p>
+            <span class="principle-icon"><svg class="icon icon-line c-backup" aria-hidden="true" focusable="false"><use href="#i-backup"/></svg></span>
+            <h3 data-i18n="value3.title">Copias que funcionan</h3>
+            <p data-i18n="value3.text">Backups de clientes y, en casa, copias cifradas con restauración probada.</p>
           </li>
         </ol>
       </div>
@@ -216,13 +206,12 @@
         <div class="xp-main">
           <p class="mono xp-when reveal" data-i18n="job.dates">10.2025 — 06.2026 · Barcelona · Presencial</p>
           <h3 class="xp-role reveal"><span data-i18n="job.role">Técnico informático</span> <em data-i18n="job.type">en formación dual</em></h3>
-          <ul class="tiles">
-            <li class="tile reveal"><svg class="icon icon-line c-headset" aria-hidden="true" focusable="false"><use href="#i-headset"/></svg><span data-i18n="job.t1">Help Desk</span></li>
-            <li class="tile reveal"><svg class="icon icon-line c-backup" aria-hidden="true" focusable="false"><use href="#i-backup"/></svg><span data-i18n="job.t2">Copias de seguridad</span></li>
-            <li class="tile reveal"><svg class="icon icon-line c-server" aria-hidden="true" focusable="false"><use href="#i-server"/></svg><span data-i18n="job.t3">Servidores</span></li>
-            <li class="tile reveal"><svg class="icon icon-line c-wrench" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg><span data-i18n="job.t4">Montaje y reparación</span></li>
-            <li class="tile reveal"><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="job.t5">Ciberseguridad</span></li>
-            <li class="tile reveal"><svg class="icon icon-line c-user" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><span data-i18n="job.t6">Atención al cliente</span></li>
+          <ul class="xp-tasks">
+            <li class="reveal"><svg class="icon icon-line c-headset" aria-hidden="true" focusable="false"><use href="#i-headset"/></svg><span data-i18n="job.t1">Help Desk a clientes: diagnóstico y resolución de incidencias, instalación de Office y eliminación de software no deseado.</span></li>
+            <li class="reveal"><svg class="icon icon-line c-backup" aria-hidden="true" focusable="false"><use href="#i-backup"/></svg><span data-i18n="job.t2">Copias de seguridad de servidores de clientes: realización y mantenimiento.</span></li>
+            <li class="reveal"><svg class="icon icon-line c-wrench" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg><span data-i18n="job.t3">Montaje, configuración y reparación de servidores y ordenadores.</span></li>
+            <li class="reveal"><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span data-i18n="job.t4">Ciberseguridad de clientes desde una consola central: antivirus y actualizaciones.</span></li>
+            <li class="reveal"><svg class="icon icon-line c-user" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><span data-i18n="job.t5">Atención al cliente en la tienda.</span></li>
           </ul>
         </div>
       </article>
@@ -280,7 +269,7 @@
           </dl>
           <p class="work-icons"><span title="Raspberry Pi 5"><svg class="icon c-raspberrypi" aria-hidden="true" focusable="false"><use href="#i-raspberrypi"/></svg><span class="sr">Raspberry Pi 5</span></span><span title="Linux"><svg class="icon c-linux" aria-hidden="true" focusable="false"><use href="#i-linux"/></svg><span class="sr">Linux</span></span><span title="Pi-hole"><svg class="icon c-pihole" aria-hidden="true" focusable="false"><use href="#i-pihole"/></svg><span class="sr">Pi-hole</span></span><span title="DNS"><svg class="icon icon-line c-network" aria-hidden="true" focusable="false"><use href="#i-network"/></svg><span class="sr">DNS</span></span><span title="NAS"><svg class="icon icon-line c-database" aria-hidden="true" focusable="false"><use href="#i-database"/></svg><span class="sr">NAS</span></span><span title="UFW · CrowdSec"><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="sr">UFW · CrowdSec</span></span><span title="Tailscale"><svg class="icon c-tailscale" aria-hidden="true" focusable="false"><use href="#i-tailscale"/></svg><span class="sr">Tailscale</span></span><span title="Nmap + Telegram"><svg class="icon c-telegram" aria-hidden="true" focusable="false"><use href="#i-telegram"/></svg><span class="sr">Nmap + Telegram</span></span></p>
           <p class="work-links">
-            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/homelab" target="_blank" rel="noopener noreferrer"><span data-i18n="link.code">Código</span> ↗</a>
+            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/homelab" target="_blank" rel="noopener noreferrer"><span data-i18n="link.docs">Ver documentación</span> ↗</a>
           </p>
         </div>
         <div class="work-shots">
@@ -339,7 +328,7 @@
         <span class="mono sec-num">04</span>
         <span class="mono sec-label" data-i18n="edu.kicker">Formación</span>
       </header>
-      <h2 class="big-title big-title-wide verso"><span class="vs"><span data-i18n="edu.t1">Estudio, practico, repito.</span></span> <span class="vs"><em data-i18n="edu.t2">Cada día un poco más.</em></span></h2>
+      <h2 class="big-title big-title-wide verso"><span class="vs"><span data-i18n="edu.t1">SMR terminado,</span></span> <span class="vs"><em data-i18n="edu.t2">ASIR y DAM en curso.</em></span></h2>
 
       <ol class="rows">
         <li class="row reveal">
@@ -461,7 +450,7 @@
       </h2>
       <p class="contact-sub" data-i18n="contact.sub">Estoy abierto a prácticas, formación dual y oportunidades junior en soporte IT, sistemas o desarrollo en Barcelona y alrededores.</p>
       <div class="contact-actions">
-        <a class="pill pill-solid pill-loop email-link magnetic" href="#contacto" data-u="684rotcivnoremlas" data-d="moc.duolci" data-goatcounter-click="email" data-goatcounter-title="Botón de email">
+        <a class="pill pill-solid email-link magnetic" href="#contacto" data-u="684rotcivnoremlas" data-d="moc.duolci" data-goatcounter-click="email" data-goatcounter-title="Botón de email">
           <span data-i18n="contact.email">Escríbeme un email</span> ↗
         </a>
         <button class="pill copy-email magnetic" type="button" data-goatcounter-click="copiar-email" data-goatcounter-title="Copiar email" data-i18n="contact.copy">Copiar email</button>
