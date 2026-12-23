@@ -1,4 +1,4 @@
-// Portfolio de Víctor Salmerón Gavilán — comportamiento de la página.
+// Portfolio de Víctor Salmerón — comportamiento de la página.
 // Librerías (alojadas en la propia web): GSAP + ScrollTrigger para animaciones, Lenis para el scroll suave.
 // Todo el texto se cambia con textContent (nunca innerHTML).
 (function () {
@@ -47,12 +47,14 @@
     "hero.l2": "IT support and systems",
     "hero.l3": ". Real experience with clients and my own server, built and secured at home.",
     "hero.cv": "Download CV (PDF)",
+    "edu.now": "In progress",
+    "edu.done": "Completed",
     "fact1.k": "(01) Now",
-    "fact1.v": "Studying DAM and ASIR at the same time, Colegio Vedruna Vall",
+    "fact1.v": "Studying DAM and ASIR at the same time",
     "fact2.k": "(02) Before",
     "fact2.v": "IT technician, 911 hours of dual training",
     "fact3.k": "(03) Base",
-    "fact3.v": "SMR at Salesians, average grade 8/10",
+    "fact3.v": "SMR in dual training, average grade 8/10",
     "hero.scroll": "↓ Scroll",
     "mq.servers": "servers",
     "mq.networks": "networking",
@@ -70,7 +72,7 @@
     "value3.text": "Client backups and, at home, encrypted backups with tested restores.",
     "exp.kicker": "Experience",
     "job.months": "hours of real IT support · 9 months",
-    "job.dates": "10.2025 — 06.2026 · Barcelona · On-site",
+    "job.dates": "10.2025 — 06.2026 · On-site",
     "job.role": "IT Technician",
     "job.type": "in dual training",
     "proj.kicker": "Work",
@@ -123,7 +125,7 @@
     "cv.sub": "PDF in English.",
     "contact.kicker": "Contact",
     "contact.t1": "Let's talk.",
-    "contact.sub": "I'm open to internships, dual training and junior opportunities in IT support, systems or development in Barcelona and the surrounding area.",
+    "contact.sub": "I'm open to internships, dual training and junior opportunities in IT support, systems or development.",
     "contact.email": "Send me an email",
     "contact.copy": "Copy email",
     "contact.copied": "Email copied ✓",
@@ -138,8 +140,8 @@
       description: (document.querySelector('meta[name="description"]') || {}).content || ""
     },
     en: {
-      title: "Víctor Salmerón Gavilán · IT Support, Systems & Development",
-      description: "Portfolio of Víctor Salmerón Gavilán: IT technician in Barcelona, DAM & ASIR student, with experience in Help Desk support, servers and cybersecurity. Projects, CV and contact."
+      title: "Víctor Salmerón · IT Support, Systems & Development",
+      description: "Portfolio of Víctor Salmerón: IT technician, DAM & ASIR student, with experience in Help Desk support, servers and cybersecurity. Projects, CV and contact."
     }
   };
 
@@ -193,17 +195,6 @@
   if (langButton) {
     langButton.addEventListener("click", function () { setLang(currentLang === "es" ? "en" : "es"); });
   }
-
-  // ---------- Reloj (hora de Barcelona) ----------
-  var clock = document.querySelector(".clock-time");
-  function tick() {
-    if (!clock) return;
-    try {
-      clock.textContent = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", hour: "2-digit", minute: "2-digit" }).format(new Date());
-    } catch (e) { clock.textContent = ""; }
-  }
-  tick();
-  window.setInterval(tick, 20000);
 
   // ---------- Barra superior al hacer scroll ----------
   var topbar = document.querySelector(".topbar");
