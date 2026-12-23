@@ -29,7 +29,6 @@
     "@type": "Person",
     "name": "Víctor Salmerón Gavilán",
     "url": "https://victorsalmeron.dev/",
-    "image": "https://victorsalmeron.dev/assets/img/victor-2026.webp",
     "jobTitle": "Técnico informático · Soporte IT, Sistemas y Desarrollo",
     "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" },
     "sameAs": [
@@ -42,12 +41,12 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261214a">
-  <script src="assets/js/boot.js?v=20261214a"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261223a">
+  <script src="assets/js/boot.js?v=20261223a"></script>
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
   <script src="assets/vendor/lenis.min.js" defer></script>
-  <script src="assets/js/main.js?v=20261214a" defer></script>
+  <script src="assets/js/main.js?v=20261223a" defer></script>
   <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
   <script data-goatcounter="https://victorsalmeron.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -127,8 +126,12 @@
         </p>
 
         <figure class="hero-fig">
-          <div class="hero-img">
-            <img src="assets/img/victor-2026.webp" srcset="assets/img/victor-2026-640.webp 640w, assets/img/victor-2026.webp 1254w" sizes="(max-width: 760px) 320px, 26vw" fetchpriority="high" width="1254" height="1254" alt="Retrato de Víctor Salmerón Gavilán con camiseta negra" data-i18n-alt="photo.alt">
+          <div class="hero-img hero-mark" aria-hidden="true">
+            <svg class="hero-ring" viewBox="0 0 200 200" focusable="false">
+              <defs><path id="ring-path" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0"/></defs>
+              <text><textPath href="#ring-path" textLength="510" data-i18n="mark.ring">SOPORTE IT · SISTEMAS · REDES · CIBERSEGURIDAD · BARCELONA · </textPath></text>
+            </svg>
+            <span class="hero-mark-letters">V<span class="dot">.</span>S</span>
           </div>
           <figcaption class="mono" data-i18n="photo.caption">Fig. 01 — Barcelona, 2026</figcaption>
         </figure>

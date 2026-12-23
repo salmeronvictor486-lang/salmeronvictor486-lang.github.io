@@ -142,8 +142,16 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .hero-lede em { font-size: 1.08em; }
 .hero-fig figcaption { margin-top: 10px; color: var(--muted); }
 .hero-img { overflow: hidden; aspect-ratio: 1 / 1; background: var(--paper-2); }
-.hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; filter: grayscale(1) contrast(1.04); transition: filter .8s var(--ease), transform 1.2s var(--ease); }
-.hero-fig:hover .hero-img img { filter: grayscale(0); transform: scale(1.03); }
+/* Monograma en lugar de foto */
+.hero-mark { position: relative; display: grid; place-items: center; border-radius: 4px; }
+.hero-ring { position: absolute; inset: 6%; width: 88%; height: 88%; animation: ring-spin 28s linear infinite; }
+.hero-ring text { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; fill: var(--ink-2, #3a3935); }
+.hero-mark-letters { font-family: var(--serif); font-style: italic; font-size: clamp(64px, 7vw, 120px); line-height: 1; letter-spacing: -.03em; color: var(--ink); transition: transform 1.2s var(--ease), color .6s var(--ease); }
+.hero-mark-letters .dot { color: var(--accent); margin: 0 .05em 0 .02em; }
+.hero-fig:hover .hero-mark-letters { transform: scale(1.06); }
+.hero-fig:hover .hero-ring { animation-duration: 9s; }
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .hero-ring { animation: none; } }
 .hero-facts { display: grid; gap: 0; border-top: 1px solid var(--ink); }
 .fact { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .fact dt { color: var(--muted); padding-top: 2px; }
