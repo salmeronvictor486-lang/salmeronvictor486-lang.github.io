@@ -40,12 +40,12 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-tight-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261225c">
-  <script src="assets/js/boot.js?v=20261225c"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261228a">
+  <script src="assets/js/boot.js?v=20261228a"></script>
   <script src="assets/vendor/gsap.min.js" defer></script>
   <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
   <script src="assets/vendor/lenis.min.js" defer></script>
-  <script src="assets/js/main.js?v=20261225c" defer></script>
+  <script src="assets/js/main.js?v=20261228a" defer></script>
   <!-- Contador de visitas (GoatCounter): sin cookies ni datos personales -->
   <script data-goatcounter="https://victorsalmeron.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -242,73 +242,31 @@
         </div>
       </article>
 
-      <article class="work work-flip" id="p-winclean">
-        <a class="work-media" href="https://victorsalmeron.dev/WinClean/es/" data-href-en="https://victorsalmeron.dev/WinClean/" target="_blank" rel="noopener noreferrer" aria-label="WinClean — web">
-          <img class="parallax" src="assets/img/winclean-v2.webp" srcset="assets/img/winclean-v2-640.webp 640w, assets/img/winclean-v2.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="840" alt="WinClean: pantalla de inicio con los niveles de limpieza y pantalla de revisión de cambios" data-i18n-alt="wc.alt" loading="lazy">
+      <article class="work work-flip" id="p-soc">
+        <a class="work-media" href="https://github.com/salmeronvictor486-lang/homelab/blob/main/docs/08-soc-honeypot.md" target="_blank" rel="noopener noreferrer" aria-label="Mini SOC — GitHub">
+          <img class="parallax" src="assets/img/soc.webp" srcset="assets/img/soc-640.webp 640w, assets/img/soc.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="840" alt="Panel de Grafana con los ataques detectados, lista de alertas de CrowdSec y aviso de Telegram de una IP bloqueada" data-i18n-alt="soc.alt" loading="lazy">
         </a>
         <div class="work-info">
-          <p class="mono work-meta"><span>P—02</span><span data-i18n="wc.cat">Programa para Windows 10 y 11</span></p>
-          <h3 class="work-title">Win<em>Clean</em></h3>
-          <p class="work-tagline" data-i18n="wc.tagline">Limpia Windows a tu manera: quita telemetría, anuncios, Copilot y apps que no usas, viendo cada cambio antes de aplicarlo.</p>
-          <p class="work-desc" data-i18n="wc.desc">Cada ajuste está documentado por Microsoft, se explica antes de tocar nada y se puede deshacer. De código abierto y en versión de prueba: conviene usarlo primero en una máquina virtual.</p>
+          <p class="mono work-meta"><span>P—02</span><span data-i18n="soc.cat">Detección y respuesta · Raspberry Pi 5</span></p>
+          <h3 class="work-title">Mini <em>SOC</em></h3>
+          <p class="work-tagline" data-i18n="soc.tagline">Servicios trampa que delatan a quien los toca. La Raspberry detecta el ataque, bloquea la IP, me avisa al móvil y lo muestra en un panel.</p>
+          <p class="work-desc" data-i18n="soc.desc">Honeypot con OpenCanary, una regla de detección propia en CrowdSec y los registros reunidos en Grafana con Loki y Alloy. Lo comprobé atacando mi propia Raspberry desde una máquina virtual con Kali: escaneo de puertos, acceso al FTP falso y fuerza bruta por SSH.</p>
           <dl class="work-stats">
-            <div><dt>3</dt><dd data-i18n="wc.s1">niveles de limpieza, o uno a uno</dd></div>
-            <div><dt>6</dt><dd data-i18n="wc.s2">protecciones que nunca toca</dd></div>
-            <div><dt>0</dt><dd data-i18n="wc.s3">telemetría, cuentas o anuncios</dd></div>
+            <div><dt>6</dt><dd data-i18n="soc.s1">servicios trampa</dd></div>
+            <div><dt>3</dt><dd data-i18n="soc.s2">ataques de prueba, los tres detectados y bloqueados</dd></div>
+            <div><dt>1</dt><dd data-i18n="soc.s3">contacto con la trampa basta para bloquear</dd></div>
           </dl>
-          <p class="work-icons"><span title="Tauri"><svg class="icon c-tauri" aria-hidden="true" focusable="false"><use href="#i-tauri"/></svg><span class="sr">Tauri</span></span><span title="Rust"><svg class="icon c-rust" aria-hidden="true" focusable="false"><use href="#i-rust"/></svg><span class="sr">Rust</span></span><span title="TypeScript"><svg class="icon c-typescript" aria-hidden="true" focusable="false"><use href="#i-typescript"/></svg><span class="sr">TypeScript</span></span><span title="GitHub Actions"><svg class="icon c-githubactions" aria-hidden="true" focusable="false"><use href="#i-githubactions"/></svg><span class="sr">GitHub Actions</span></span><span title="Claude Code"><svg class="icon c-claude" aria-hidden="true" focusable="false"><use href="#i-claude"/></svg><span class="sr">Claude Code</span></span></p>
+          <p class="work-icons"><span title="Raspberry Pi 5"><svg class="icon c-raspberrypi" aria-hidden="true" focusable="false"><use href="#i-raspberrypi"/></svg><span class="sr">Raspberry Pi 5</span></span><span title="Linux"><svg class="icon c-linux" aria-hidden="true" focusable="false"><use href="#i-linux"/></svg><span class="sr">Linux</span></span><span title="OpenCanary"><svg class="icon icon-line c-network" aria-hidden="true" focusable="false"><use href="#i-target"/></svg><span class="sr">OpenCanary</span></span><span title="CrowdSec"><svg class="icon icon-line c-shield" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg><span class="sr">CrowdSec</span></span><span title="Grafana · Loki · Alloy"><svg class="icon icon-line c-network" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg><span class="sr">Grafana · Loki · Alloy</span></span><span title="Telegram"><svg class="icon c-telegram" aria-hidden="true" focusable="false"><use href="#i-telegram"/></svg><span class="sr">Telegram</span></span></p>
           <p class="work-links">
-            <a class="arrow-link roll" href="https://victorsalmeron.dev/WinClean/es/" data-href-en="https://victorsalmeron.dev/WinClean/" target="_blank" rel="noopener noreferrer"><span data-i18n="link.web">Ver web</span> ↗</a>
-            <a class="arrow-link roll" href="https://victorsalmeron.dev/WinClean/demo/" target="_blank" rel="noopener noreferrer"><span data-i18n="link.demo">Probar demo</span> ↗</a>
-            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/WinClean" target="_blank" rel="noopener noreferrer"><span data-i18n="link.code">Código</span> ↗</a>
+            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/homelab/blob/main/docs/08-soc-honeypot.md" target="_blank" rel="noopener noreferrer"><span data-i18n="link.docs">Ver documentación</span> ↗</a>
+            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/homelab/tree/main/config" target="_blank" rel="noopener noreferrer"><span data-i18n="link.code">Código</span> ↗</a>
           </p>
         </div>
         <div class="work-shots work-shots-app">
-          <figure><img src="assets/img/winclean/manual-v2.webp" width="1080" height="700" alt="WinClean en modo manual, con cada ajuste por separado" data-i18n-alt="wc.shot1alt" loading="lazy"><figcaption class="mono" data-i18n="wc.shot1">Manual · ajuste a ajuste</figcaption></figure>
-          <figure><img src="assets/img/winclean/history-v2.webp" width="1080" height="700" alt="Historial de cambios de WinClean" data-i18n-alt="wc.shot2alt" loading="lazy"><figcaption class="mono" data-i18n="wc.shot2">Historial · todo queda apuntado</figcaption></figure>
-          <figure><img src="assets/img/winclean/cleanup-v2.webp" width="1080" height="860" alt="Sección de limpieza de archivos de WinClean" data-i18n-alt="wc.shot3alt" loading="lazy"><figcaption class="mono" data-i18n="wc.shot3">Limpieza · espacio en disco</figcaption></figure>
-          <figure><img src="assets/img/winclean/gaming-v2.webp" width="1080" height="860" alt="Sección de juegos de WinClean" data-i18n-alt="wc.shot4alt" loading="lazy"><figcaption class="mono" data-i18n="wc.shot4">Juegos · ajustes para jugar</figcaption></figure>
-        </div>
-      </article>
-
-      <article class="work" id="p-tico">
-        <a class="work-media" href="https://victorsalmeron.dev/TICO-AI-ASSITANT/" target="_blank" rel="noopener noreferrer" aria-label="TICO AI Assistant — web">
-          <img class="parallax" src="assets/img/tico-2026.webp" srcset="assets/img/tico-2026-640.webp 640w, assets/img/tico-2026.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="675" alt="Pantalla de presentación de TICO: un pequeño robot blanco con ojos turquesa" data-i18n-alt="tico.alt" loading="lazy">
-        </a>
-        <div class="work-info">
-          <p class="mono work-meta"><span>P—03</span><span data-i18n="tico.cat">App de escritorio · Windows / macOS / Linux</span></p>
-          <h3 class="work-title">TICO <em>AI Assistant</em></h3>
-          <p class="work-tagline" data-i18n="tico.tagline">Un pequeño robot que vive en la parte de arriba de la pantalla, chatea contigo y, solo cuando se lo pides, mira tu pantalla para ayudarte.</p>
-          <dl class="work-stats">
-            <div><dt>6</dt><dd data-i18n="tico.s1">versiones publicadas</dd></div>
-            <div><dt>12</dt><dd data-i18n="tico.s2">proveedores de IA</dd></div>
-            <div><dt>3</dt><dd data-i18n="tico.s3">sistemas: Windows, macOS y Linux</dd></div>
-          </dl>
-          <p class="work-icons"><span title="Tauri"><svg class="icon c-tauri" aria-hidden="true" focusable="false"><use href="#i-tauri"/></svg><span class="sr">Tauri</span></span><span title="Rust"><svg class="icon c-rust" aria-hidden="true" focusable="false"><use href="#i-rust"/></svg><span class="sr">Rust</span></span><span title="TypeScript"><svg class="icon c-typescript" aria-hidden="true" focusable="false"><use href="#i-typescript"/></svg><span class="sr">TypeScript</span></span><span title="SQLite"><svg class="icon c-sqlite" aria-hidden="true" focusable="false"><use href="#i-sqlite"/></svg><span class="sr">SQLite</span></span><span title="GitHub Actions"><svg class="icon c-githubactions" aria-hidden="true" focusable="false"><use href="#i-githubactions"/></svg><span class="sr">GitHub Actions</span></span><span title="Claude Code"><svg class="icon c-claude" aria-hidden="true" focusable="false"><use href="#i-claude"/></svg><span class="sr">Claude Code</span></span></p>
-          <p class="work-links">
-            <a class="arrow-link roll" href="https://victorsalmeron.dev/TICO-AI-ASSITANT/" target="_blank" rel="noopener noreferrer"><span data-i18n="link.web">Ver web</span> ↗</a>
-            <a class="arrow-link roll" href="https://github.com/salmeronvictor486-lang/TICO-AI-ASSITANT" target="_blank" rel="noopener noreferrer"><span data-i18n="link.code">Código</span> ↗</a>
-          </p>
-        </div>
-      </article>
-
-      <article class="work work-flip" id="p-dragon">
-        <a class="work-media" href="dragon-fall/" target="_blank" rel="noopener" aria-label="Dragon Fall — jugar" data-goatcounter-click="jugar-dragon-fall-imagen" data-goatcounter-title="Jugar a Dragon Fall (imagen)">
-          <img class="parallax" src="assets/img/dragon-fall.webp" srcset="assets/img/dragon-fall-640.webp 640w, assets/img/dragon-fall.webp 1200w" sizes="(max-width: 900px) 100vw, 56vw" width="1200" height="675" alt="Pantalla de título de Dragon Fall: logo pixel art sobre un atardecer, Goku en la nube Kinton y Goku y Vegeta Super Saiyan a los lados del menú" data-i18n-alt="df.alt" loading="lazy">
-        </a>
-        <div class="work-info">
-          <p class="mono work-meta"><span>P—04</span><span data-i18n="df.cat">Videojuego web · navegador y móvil</span></p>
-          <h3 class="work-title">Dragon <em>Fall</em></h3>
-          <p class="work-tagline" data-i18n="df.tagline">Un survivor en pixel art del universo Dragon Ball: eliges guerrero, aguantas oleadas, ganas habilidades al subir de nivel y abres cápsulas para conseguir personajes.</p>
-          <dl class="work-stats">
-            <div><dt>20</dt><dd data-i18n="df.s1">jefes en 5 sagas</dd></div>
-            <div><dt>1</dt><dd data-i18n="df.s2">archivo HTML, sin imágenes</dd></div>
-            <div><dt>100 %</dt><dd data-i18n="df.s3">dibujado por código</dd></div>
-          </dl>
-          <p class="work-icons"><span title="HTML Canvas"><svg class="icon c-html5" aria-hidden="true" focusable="false"><use href="#i-html5"/></svg><span class="sr">HTML Canvas</span></span><span title="JavaScript"><svg class="icon c-javascript" aria-hidden="true" focusable="false"><use href="#i-javascript"/></svg><span class="sr">JavaScript</span></span><span title="Firebase"><svg class="icon c-firebase" aria-hidden="true" focusable="false"><use href="#i-firebase"/></svg><span class="sr">Firebase</span></span><span title="Claude Code"><svg class="icon c-claude" aria-hidden="true" focusable="false"><use href="#i-claude"/></svg><span class="sr">Claude Code</span></span></p>
-          <p class="work-links">
-            <a class="arrow-link roll" href="dragon-fall/" target="_blank" rel="noopener" data-goatcounter-click="jugar-dragon-fall" data-goatcounter-title="Jugar a Dragon Fall"><span data-i18n="link.play">Jugar</span> ↗</a>
-          </p>
+          <figure><img src="assets/img/soc/grafana.webp" width="1400" height="514" alt="Panel de Grafana tras el simulacro: contactos con el honeypot, IP bloqueadas, intentos SSH y sondas de escaneo" data-i18n-alt="soc.shot1alt" loading="lazy"><figcaption class="mono" data-i18n="soc.shot1">Grafana · el simulacro en un panel</figcaption></figure>
+          <figure><img src="assets/img/soc/telegram.webp" width="900" height="296" alt="Aviso de Telegram: IP bloqueada una hora por fuerza bruta SSH" data-i18n-alt="soc.shot2alt" loading="lazy"><figcaption class="mono" data-i18n="soc.shot2">Telegram · aviso de IP bloqueada</figcaption></figure>
+          <figure><img src="assets/img/soc/alertas.webp" width="964" height="176" alt="Lista de alertas de CrowdSec con el escaneo, el honeypot y la fuerza bruta SSH" data-i18n-alt="soc.shot3alt" loading="lazy"><figcaption class="mono" data-i18n="soc.shot3">CrowdSec · los tres ataques, bloqueados</figcaption></figure>
+          <figure><img src="assets/img/soc/parser.webp" width="588" height="211" alt="CrowdSec procesando un evento del honeypot con la regla propia" data-i18n-alt="soc.shot4alt" loading="lazy"><figcaption class="mono" data-i18n="soc.shot4">Mi regla · del evento al bloqueo</figcaption></figure>
         </div>
       </article>
     </section>
