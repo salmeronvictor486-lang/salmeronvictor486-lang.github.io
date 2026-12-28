@@ -386,15 +386,13 @@ button.pill { font-family: inherit; color: inherit; background: none; cursor: po
 
 /* Capturas reales del homelab */
 .work-desc { margin: 18px 0 0; color: var(--ink-2); font-size: 15px; line-height: 1.55; max-width: 52ch; }
-.work-shots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 4.5vw, 64px) clamp(24px, 4vw, 56px); align-items: end; }
+.work-shots { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 24px; align-items: start; }
 .work-shots figure { margin: 0; }
-.work-shots .shot-wide { grid-column: 1 / -1; }
-.work-shots img { display: block; width: 100%; height: auto; background: #1d2333; border-radius: 6px; }
-.work-shots figure:nth-child(-n+3) img { padding: 10px 12px; box-sizing: border-box; }
+.work-shots img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; box-sizing: border-box; padding: 12px; background: #1d2333; border-radius: 6px; }
 .work-shots figcaption { margin-top: 8px; font-size: 12px; color: var(--ink-2); }
-@media (max-width: 700px) { .work-shots { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .work-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 14px; } }
 /* Capturas de una app: sin el marco de las capturas de terminal */
-.work-shots.work-shots-app figure img { padding: 0; background: #111516; }
+.work-shots.work-shots-app figure img { padding: 0; object-fit: cover; object-position: left top; background: #111516; }
 
 /* Barra de lectura */
 .read-progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 200; background: var(--accent); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }

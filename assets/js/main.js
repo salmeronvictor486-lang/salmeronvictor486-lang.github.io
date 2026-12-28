@@ -105,7 +105,7 @@
     "wc.shot4alt": "WinClean games section",
     "link.demo": "Try the demo",
     "link.web": "Visit website",
-    "hl.alt": "Raspberry Pi 5 powered on inside its official red case",
+    "hl.alt": "Raspberry Pi 5 with active cooler and its official case, next to the output of the pihole status command",
     "hl.cat": "Cybersecurity homelab · Raspberry Pi 5",
     "hl.tagline": "My own home server, built and secured by me: a Raspberry Pi 5 that blocks ads across the whole network, stores files, stops attacks and alerts my phone when an unknown device connects.",
     "edu.kicker": "Education",
